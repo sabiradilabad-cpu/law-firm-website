@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mohd Sabir & Madhusudan Raju, experienced lawyers in Adilabad, Telangana, offering legal services in family law, criminal law, and civil law.">
+    <meta name="keywords" content="lawyers in Adilabad, legal services Telangana, Mohd Sabir, Madhusudan Raju, law firm">
+    <title>Sabir & Raju Legal Counsel - Adilabad, Telangana</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background-color: #1a3c6e;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+        }
+
+        nav {
+            background-color: #f4f4f4;
+            padding: 1rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #1a3c6e;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #007bff;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+        }
+
+        .section {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about, .services, .contact {
+            margin-bottom: 2rem;
+        }
+
+        .about h2, .services h2, .contact h2 {
+            color: #1a3c6e;
+            margin-bottom: 1rem;
+        }
+
+        .services ul {
+            list-style: disc;
+            margin-left: 2rem;
+        }
+
+        .contact form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            max-width: 500px;
+        }
+
+        .contact input, .contact textarea {
+            padding: 0.5rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .contact button {
+            background-color: #1a3c6e;
+            color: white;
+            padding: 0.75rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background-color: #007bff;
+        }
+
+        footer {
+            background-color: #1a3c6e;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sabir & Raju Legal Counsel</h1>
+        <p>Trusted Legal Services in Adilabad, Telangana</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <h2>Your Trusted Legal Partners in Adilabad</h2>
+        <p>Providing expert legal advice and representation for all your legal needs.</p>
+    </section>
+
+    <section id="about" class="section about">
+        <h2>About Us</h2>
+        <p>Sabir & Raju Legal Counsel is a premier law firm based in Adilabad, Telangana. With years of experience, Mohd Sabir and Madhusudan Raju are dedicated to providing high-quality legal services to individuals and businesses. Our mission is to deliver justice with integrity and professionalism.</p>
+        <p>We understand the unique legal challenges faced by our clients in Telangana and strive to offer personalized solutions tailored to your needs.</p>
+    </section>
+
+    <section id="services" class="section services">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Family Law: Divorce, child custody, and alimony</li>
+            <li>Criminal Law: Defense in criminal cases and bail applications</li>
+            <li>Civil Law: Property disputes, contract agreements, and litigation</li>
+            <li>Legal Consultation: Expert advice for individuals and businesses</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="section contact">
+        <h2>Contact Us</h2>
+        <p>Reach out to us for a consultation. We're here to help!</p>
+        <form id="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p><strong>Address:</strong> Sabir & Raju Legal Counsel, Near District Court, Adilabad, Telangana 504001</p>
+        <p><strong>Phone:</strong> +91 96761 90784</p>
+        <p><strong>Email:</strong> sabiradilabad@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Sabir & Raju Legal Counsel. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
